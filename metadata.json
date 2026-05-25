@@ -1,0 +1,6 @@
+{
+  "name": "MetroNotes",
+  "description": "Buku catatan bertema metro minimalis dengan sinkronisasi awan, pembagian kategori, harian, dan pop-up interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
